@@ -2,7 +2,7 @@
 (Temporary Name)
 
 Aplicação para consulta e acompanhamento de processos judiciais, com base nos
-metadados públicos da **API Pública do Datajud (CNJ)**.
+metadados públicos da DJEN.
 
 ## Objetivo
 
