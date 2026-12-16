@@ -22,10 +22,14 @@ tribunal.
 - [ ] Detecção de processos e movimentações novos
 - [ ] Armazenamento local em banco próprio (SQLite)
 
-**Fase 2 (aplicativo)**
-- [ ] Interface desktop com login e armazenamento seguro de credenciais
-- [ ] Lista de processos, status e histórico de movimentações
-- [ ] Atualização periódica automática
+**Fase 2 (frontend em JavaScript)**
+
+- [ ] Tela de consulta: busca por número, visualização e opção de salvar
+- [ ] Tela "Meus processos": lista com busca e filtros
+- [ ] Tela de detalhe: dados do processo e histórico de publicações
+- [ ] Avisos de carregamento, de erro e de consulta sem resultado
+- [ ] Instalador para Windows
+
 
 **Fase 3 (planejado)**
 - [ ] Cálculo e armazenamento de prazos processuais
@@ -35,5 +39,7 @@ tribunal.
 - Java
 - API Pública do Datajud (Elasticsearch DSL)
 - SQLite
-
+- JavaScript
+- HTML
+- CSS
 
